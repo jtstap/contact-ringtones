@@ -289,4 +289,5 @@ Outlook, iCloud directly, Nextcloud, Fastmail, etc." above.
 ## License
 
 MIT — see `LICENSE`. Use it, fork it, adapt it to your own contacts
-provider; no attribution required, no warranty provided.
+provider. A mention or link back to this repo is appreciated if it helped
+you, but it isn't required.
