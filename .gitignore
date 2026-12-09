@@ -1,0 +1,29 @@
+# Credentials
+.env
+client_secret*.json
+token*.json
+
+# Personal contact data
+backups/
+exports/
+reports/
+*.vcf
+*.csv
+
+# Real group/tone config and its derived history - keep only the example
+groups_config.py
+group_tones.json
+
+# Author's own working/planning notes (real group names throughout)
+CLAUDE.md
+PLAN.md
+RESULTS.md
+
+# Audio sources and generated tones
+audio/
+*.m4r
+
+# Python
+.venv/
+__pycache__/
+*.pyc
